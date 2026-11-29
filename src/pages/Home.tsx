@@ -117,7 +117,7 @@ const ComplexLightningBolt = ({ isMainStrike }: { isMainStrike: boolean }) => (
 );
 
 const heroImages = [
-  "https://drive.google.com/thumbnail?id=1-1Usfavo3RTjTIsAW5psm2reCNzq6Hs3&sz=w1920"
+  "https://drive.google.com/thumbnail?id=1f3cG7QmXTZZkDD6f4hXnHQYhnloBSREL&sz=w1920"
 ];
 
 const Home: React.FC = () => {
@@ -264,26 +264,20 @@ const Home: React.FC = () => {
           - md:min-h-0 and md:h-[60vh] forces the section to be shorter on tablet.
           - Content sizing restored to larger values below.
       */}
-      <section className="relative min-h-[90vh] md:min-h-0 md:h-[60vh] lg:h-screen flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0 overflow-hidden [container-type:size]">
+      <section className="relative min-h-[90vh] md:min-h-0 md:h-[60vh] lg:h-screen flex items-center justify-center overflow-hidden bg-black">
+        <div className="absolute inset-0 z-0 overflow-hidden">
           <AnimatePresence mode="popLayout" initial={false}>
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[max(100cqw,177.78cqh)] h-[max(100cqh,56.25cqw)] min-w-full min-h-full">
-              <motion.iframe
-                key={currentHeroImage}
-                src="https://www.youtube.com/embed/Eby7D28MtjA?si=VTZ6uAxjDp93OaHZ&autoplay=1&loop=1&mute=1&playlist=Eby7D28MtjA&controls=0&showinfo=0&rel=0&playsinline=1"
-                title="YouTube video player"
-                className="w-full h-full"
-                style={{ pointerEvents: 'none' }}
-                initial={{ opacity: 0, scale: 1.12 }}
-                animate={{ opacity: 1, scale: 1.05 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 1.5, ease: "easeInOut" }}
-                frameBorder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allowFullScreen
-              />
-            </div>
+            <motion.img
+              key={currentHeroImage}
+              src={heroImages[currentHeroImage]}
+              alt="Joaquim & Fernandes — Infraestruturas Elétricas"
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+              initial={{ opacity: 0, scale: 1.12 }}
+              animate={{ opacity: 1, scale: 1.05 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 1.5, ease: "easeInOut" }}
+            />
           </AnimatePresence>
           <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-black/30 z-10"></div>
         </div>
