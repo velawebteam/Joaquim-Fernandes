@@ -1,17 +1,18 @@
-import React from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
-import { ShieldCheck, Zap, Award, Check } from 'lucide-react';
+import { ShieldCheck, Zap, Award, Check, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
 import CTAButton from '@/components/CTAButton';
 import { useLanguage } from '@/context/LanguageContext';
 
 const Partners: React.FC = () => {
-  const { t } = useLanguage();
-
-  if (!t || !t.partners) {
-    return null;
-  }
+  const { t, language } = useLanguage();
+  const carouselRef = useRef<HTMLDivElement>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(true);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   // Define slots including new partners
   const partnerSlots = [
@@ -48,6 +49,77 @@ const Partners: React.FC = () => {
     { type: "JSL", image: "https://drive.google.com/thumbnail?id=1JMw3WQBSWaBGzsQXZGyYtxX3FB8cmYye&sz=w1000", url: "https://jsl-online.com/", scaleClass: "scale-150" },
   ];
 
+  const updateScrollState = useCallback(() => {
+    const el = carouselRef.current;
+    if (!el) return;
+
+    const { scrollLeft, scrollWidth, clientWidth } = el;
+    const maxScroll = Math.max(0, scrollWidth - clientWidth);
+
+    setCanScrollLeft(scrollLeft > 4);
+    setCanScrollRight(scrollLeft < maxScroll - 4);
+
+    if (maxScroll > 0) {
+      const ratio = Math.min(1, Math.max(0, scrollLeft / maxScroll));
+      setActiveIndex(Math.round(ratio * (partnerSlots.length - 1)));
+      const visibleRatio = ((scrollLeft + clientWidth) / scrollWidth) * 100;
+      setScrollProgress(Math.min(100, Math.max(0, visibleRatio)));
+    } else {
+      setActiveIndex(0);
+      setScrollProgress(100);
+    }
+  }, [partnerSlots.length]);
+
+  useEffect(() => {
+    updateScrollState();
+    window.addEventListener('resize', updateScrollState);
+    return () => window.removeEventListener('resize', updateScrollState);
+  }, [updateScrollState]);
+
+  const scrollCarousel = (direction: 'left' | 'right') => {
+    const el = carouselRef.current;
+    if (!el) return;
+
+    const firstCard = el.firstElementChild as HTMLElement | null;
+    const gap = window.innerWidth >= 768 ? 24 : 16;
+    const step = firstCard ? firstCard.offsetWidth + gap : el.clientWidth * 0.8;
+
+    el.scrollBy({
+      left: direction === 'left' ? -step : step,
+      behavior: 'smooth',
+    });
+  };
+
+  const handleProgressBarClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    const el = carouselRef.current;
+    if (!el) return;
+
+    const rect = e.currentTarget.getBoundingClientRect();
+    const clickRatio = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
+    const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
+
+    el.scrollTo({
+      left: clickRatio * maxScroll,
+      behavior: 'smooth',
+    });
+  };
+
+  const prevLabel =
+    language === 'en' ? 'Previous partner' :
+    language === 'es' ? 'Socio anterior' :
+    language === 'fr' ? 'Partenaire précédent' :
+    'Parceiro anterior';
+
+  const nextLabel =
+    language === 'en' ? 'Next partner' :
+    language === 'es' ? 'Siguiente socio' :
+    language === 'fr' ? 'Partenaire suivant' :
+    'Próximo parceiro';
+
+  if (!t || !t.partners) {
+    return null;
+  }
+
   return (
     <div className="pt-24 pb-0 bg-white overflow-x-hidden">
       <SEO 
@@ -70,7 +142,7 @@ const Partners: React.FC = () => {
 
       <div className="container mx-auto px-6 md:px-12 py-16 md:py-24">
         
-        {/* 3. FORNECEDORES: 6 Cartões Brancos (Layout Grid) */}
+        {/* 3. FORNECEDORES: 6 Cartões Brancos (Layout Grid em PC / Carrossel Horizontal em Mobile & Tablet) */}
         <section className="mb-24">
           <div className="mb-12 border-b border-gray-200 pb-4 flex flex-col md:flex-row justify-between items-end">
              <div>
@@ -87,17 +159,124 @@ const Partners: React.FC = () => {
              </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-8">
+          {/* MOBILE & TABLET (< lg): Carrossel Horizontal Navegável */}
+          <div className="lg:hidden relative">
+            <button
+              type="button"
+              onClick={() => scrollCarousel('left')}
+              disabled={!canScrollLeft}
+              aria-label={prevLabel}
+              className={`absolute -left-3 md:-left-5 top-[calc(50%-18px)] -translate-y-1/2 z-20 p-2.5 bg-white/95 border border-gray-200 rounded-full shadow-lg text-corporate transition-all duration-200 flex items-center justify-center ${
+                canScrollLeft
+                  ? 'hover:bg-brand-light hover:text-white hover:border-brand-light opacity-100 cursor-pointer'
+                  : 'opacity-35 cursor-not-allowed'
+              }`}
+            >
+              <ChevronLeft size={20} />
+            </button>
+
+            <button
+              type="button"
+              onClick={() => scrollCarousel('right')}
+              disabled={!canScrollRight}
+              aria-label={nextLabel}
+              className={`absolute -right-3 md:-right-5 top-[calc(50%-18px)] -translate-y-1/2 z-20 p-2.5 bg-white/95 border border-gray-200 rounded-full shadow-lg text-corporate transition-all duration-200 flex items-center justify-center ${
+                canScrollRight
+                  ? 'hover:bg-brand-light hover:text-white hover:border-brand-light opacity-100 cursor-pointer'
+                  : 'opacity-35 cursor-not-allowed'
+              }`}
+            >
+              <ChevronRight size={20} />
+            </button>
+
+            <div
+              ref={carouselRef}
+              onScroll={updateScrollState}
+              className="flex items-stretch overflow-x-auto snap-x snap-mandatory gap-4 md:gap-6 pb-4 scroll-smooth [&::-webkit-scrollbar]:hidden"
+              style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+            >
+              {partnerSlots.map((slot, index) => {
+                const CardContent = (
+                  <>
+                    {/* Main Area: Logo */}
+                    <div className="flex-grow flex items-center justify-center p-4 md:p-6 relative min-h-[120px] md:min-h-0">
+                      {slot.image ? (
+                        <img
+                          src={slot.image}
+                          alt={slot.type}
+                          className={`w-full h-full max-h-[60px] md:max-h-[100px] object-contain transition-all duration-300 ${slot.scaleClass || ''}`}
+                          referrerPolicy="no-referrer"
+                        />
+                      ) : (
+                        <div className="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-300">
+                          <ShieldCheck size={24} />
+                        </div>
+                      )}
+                    </div>
+
+                    {/* Bottom Label Area */}
+                    <div className="bg-detail py-3 px-2 text-center border-t border-gray-100 group-hover:bg-brand-light transition-colors duration-300">
+                      <span className="text-[10px] md:text-xs font-bold text-gray-500 group-hover:text-white uppercase tracking-widest transition-colors block truncate">
+                        {slot.type}
+                      </span>
+                    </div>
+                  </>
+                );
+
+                return (
+                  <div
+                    key={index}
+                    className="flex-none w-[76%] sm:w-[46%] md:w-[38%] snap-start h-48 md:h-56"
+                  >
+                    {slot.url ? (
+                      <a
+                        href={slot.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group bg-white border border-gray-200 rounded-sm hover:shadow-xl hover:border-brand-light/30 transition-all duration-300 flex flex-col h-full overflow-hidden cursor-pointer"
+                      >
+                        {CardContent}
+                      </a>
+                    ) : (
+                      <div className="group bg-white border border-gray-200 rounded-sm hover:shadow-xl hover:border-brand-light/30 transition-all duration-300 flex flex-col h-full overflow-hidden">
+                        {CardContent}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Progress Bar & Counter */}
+            <div className="mt-4 flex items-center gap-4">
+              <div
+                onClick={handleProgressBarClick}
+                className="flex-1 h-1.5 bg-gray-200 rounded-full overflow-hidden cursor-pointer"
+                role="presentation"
+              >
+                <div
+                  className="h-full bg-brand-light rounded-full transition-all duration-200"
+                  style={{ width: `${scrollProgress}%` }}
+                />
+              </div>
+              <span className="text-xs font-bold text-gray-400 tabular-nums tracking-wider">
+                {activeIndex + 1} / {partnerSlots.length}
+              </span>
+            </div>
+          </div>
+
+          {/* DESKTOP (PC >= 1024px): Layout Grid Original sem alterações */}
+          <div className="hidden lg:grid lg:grid-cols-3 lg:gap-8">
              {partnerSlots.map((slot, index) => {
                const CardContent = (
                  <>
                    {/* Main Area: Logo */}
-                   <div className="flex-grow flex items-center justify-center p-4 md:p-6 relative min-h-[120px] md:min-h-0">
+                   <div className="flex-grow flex items-center justify-center p-6 relative min-h-0">
                       {slot.image ? (
                           <img 
                               src={slot.image} 
                               alt={slot.type} 
-                              className={`w-full h-full max-h-[60px] md:max-h-[100px] object-contain transition-all duration-300 ${slot.scaleClass || ''}`} 
+                              className={`w-full h-full max-h-[100px] object-contain transition-all duration-300 ${slot.scaleClass || ''}`} 
                               referrerPolicy="no-referrer"
                           />
                       ) : (
@@ -109,7 +288,7 @@ const Partners: React.FC = () => {
 
                    {/* Bottom Label Area */}
                    <div className="bg-detail py-3 px-2 text-center border-t border-gray-100 group-hover:bg-brand-light transition-colors duration-300">
-                      <span className="text-[10px] md:text-xs font-bold text-gray-500 group-hover:text-white uppercase tracking-widest transition-colors block truncate">
+                      <span className="text-xs font-bold text-gray-500 group-hover:text-white uppercase tracking-widest transition-colors block truncate">
                          {slot.type}
                       </span>
                    </div>
@@ -123,7 +302,7 @@ const Partners: React.FC = () => {
                    whileInView={{ opacity: 1, y: 0 }}
                    transition={{ duration: 0.3 }}
                    viewport={{ once: true }}
-                   className="h-48 md:h-56"
+                   className="h-56"
                  >
                    {slot.url ? (
                      <a 

@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { ArrowRight, Mail, CheckCircle, ChevronLeft, ChevronRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -9,38 +9,54 @@ import { useLanguage } from '@/context/LanguageContext';
 const Careers: React.FC = () => {
   const { t } = useLanguage();
   const [activeJobIndex, setActiveJobIndex] = useState(0);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(true);
   const [isMouseDown, setIsMouseDown] = useState(false);
   const [startX, setStartX] = useState(0);
   const [scrollLeftState, setScrollLeftState] = useState(0);
   const jobsContainerRef = useRef<HTMLDivElement>(null);
+  const pendingTargetRef = useRef<{ x: number; expiresAt: number } | null>(null);
 
-  React.useEffect(() => {
+  const updateScrollState = useCallback(() => {
     const container = jobsContainerRef.current;
     if (!container) return;
 
-    const options = {
-      root: container,
-      threshold: 0.6,
-    };
+    const { scrollLeft, scrollWidth, clientWidth } = container;
+    const maxScroll = Math.max(0, scrollWidth - clientWidth);
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const index = Array.from(container.children).indexOf(entry.target);
-          setActiveJobIndex(index);
+    setCanScrollLeft(scrollLeft > 8);
+    setCanScrollRight(scrollLeft < maxScroll - 8);
+
+    const children = Array.from(container.children) as HTMLElement[];
+    if (children.length > 0) {
+      const viewportCenter = scrollLeft + clientWidth / 2;
+      let closestIndex = 0;
+      let minDistance = Infinity;
+
+      children.forEach((child, index) => {
+        const childCenter = child.offsetLeft + child.offsetWidth / 2;
+        const distance = Math.abs(viewportCenter - childCenter);
+        if (distance < minDistance) {
+          minDistance = distance;
+          closestIndex = index;
         }
       });
-    }, options);
 
-    Array.from(container.children).forEach((child) => observer.observe(child));
+      setActiveJobIndex(closestIndex);
+    }
+  }, []);
 
-    return () => observer.disconnect();
-  }, [t.careers.jobs.length]);
+  useEffect(() => {
+    updateScrollState();
+    window.addEventListener('resize', updateScrollState);
+    return () => window.removeEventListener('resize', updateScrollState);
+  }, [updateScrollState, t?.careers?.jobs?.length]);
 
   if (!t || !t.careers) return null;
 
   const handleMouseDown = (e: React.MouseEvent) => {
     if (!jobsContainerRef.current) return;
+    pendingTargetRef.current = null;
     setIsMouseDown(true);
     setStartX(e.pageX - jobsContainerRef.current.offsetLeft);
     setScrollLeftState(jobsContainerRef.current.scrollLeft);
@@ -67,29 +83,44 @@ const Careers: React.FC = () => {
     jobsContainerRef.current.style.scrollBehavior = 'smooth';
   };
 
-  const scrollToJob = (index: number) => {
-    if (jobsContainerRef.current) {
-      const container = jobsContainerRef.current;
-      const children = Array.from(container.children);
-      const targetChild = children[index] as HTMLElement;
-      
-      if (targetChild) {
-        const containerWidth = container.offsetWidth;
-        const targetWidth = targetChild.offsetWidth;
-        const targetLeft = targetChild.offsetLeft;
-        
-        // Calculate the scroll position that centers the target child
-        const scrollToX = targetLeft - (containerWidth / 2) + (targetWidth / 2);
-        
-        container.scrollTo({
-          left: scrollToX,
-          behavior: 'smooth'
-        });
-        
-        // Force update index for immediate feedback
-        setActiveJobIndex(index);
-      }
+  const navigateJob = (direction: 'prev' | 'next') => {
+    const container = jobsContainerRef.current;
+    if (!container) return;
+
+    const children = Array.from(container.children) as HTMLElement[];
+    if (children.length === 0) return;
+
+    const { scrollWidth, clientWidth } = container;
+    const maxScroll = Math.max(0, scrollWidth - clientWidth);
+    const now = Date.now();
+    const baseScrollLeft =
+      pendingTargetRef.current && pendingTargetRef.current.expiresAt > now
+        ? pendingTargetRef.current.x
+        : container.scrollLeft;
+
+    const targets = children.map((child) => {
+      const raw = child.offsetLeft - clientWidth / 2 + child.offsetWidth / 2;
+      const clamped = Math.min(maxScroll, Math.max(0, raw));
+      if (clamped < 40) return 0;
+      if (maxScroll - clamped < 40) return maxScroll;
+      return clamped;
+    });
+
+    let targetX = baseScrollLeft;
+    if (direction === 'next') {
+      const nextTarget = targets.find((x) => x > baseScrollLeft + 40);
+      targetX = nextTarget !== undefined ? nextTarget : maxScroll;
+    } else {
+      const prevTargets = targets.filter((x) => x < baseScrollLeft - 40);
+      targetX = prevTargets.length > 0 ? prevTargets[prevTargets.length - 1] : 0;
     }
+
+    pendingTargetRef.current = { x: targetX, expiresAt: now + 500 };
+
+    container.scrollTo({
+      left: targetX,
+      behavior: 'smooth',
+    });
   };
 
   return (
@@ -163,18 +194,20 @@ const Careers: React.FC = () => {
           </h2>
 
           <div className="relative group/carousel">
-            {/* Navigation Arrows (PC only) */}
+            {/* Navigation Arrows */}
             <button 
-              onClick={(e) => { e.preventDefault(); if (jobsContainerRef.current) jobsContainerRef.current.scrollTo({ left: 0, behavior: 'smooth' }); }}
-              className={`absolute -left-4 md:-left-12 top-1/2 -translate-y-1/2 z-20 p-2 md:p-4 bg-white shadow-xl rounded-full border border-gray-100 text-corporate hover:bg-brand-light hover:text-white transition-all duration-300 flex items-center justify-center group/btn ${(jobsContainerRef.current?.scrollLeft || 0) === 0 ? 'hidden' : ''}`}
+              type="button"
+              onClick={(e) => { e.preventDefault(); navigateJob('prev'); }}
+              className={`absolute -left-4 md:-left-12 top-1/2 -translate-y-1/2 z-20 p-2 md:p-4 bg-white shadow-xl rounded-full border border-gray-100 text-corporate hover:bg-brand-light hover:text-white transition-all duration-300 flex items-center justify-center group/btn ${!canScrollLeft ? 'hidden' : ''}`}
               aria-label="Previous job"
             >
               <ChevronLeft size={28} className="group-hover/btn:-translate-x-1 transition-transform" />
             </button>
             
             <button 
-              onClick={(e) => { e.preventDefault(); if (jobsContainerRef.current) jobsContainerRef.current.scrollTo({ left: jobsContainerRef.current.scrollWidth, behavior: 'smooth' }); }}
-              className={`absolute -right-4 md:-right-12 top-1/2 -translate-y-1/2 z-20 p-2 md:p-4 bg-white shadow-xl rounded-full border border-gray-100 text-corporate hover:bg-brand-light hover:text-white transition-all duration-300 flex items-center justify-center group/btn ${activeJobIndex === t.careers.jobs.length - 1 ? 'hidden' : ''}`}
+              type="button"
+              onClick={(e) => { e.preventDefault(); navigateJob('next'); }}
+              className={`absolute -right-4 md:-right-12 top-1/2 -translate-y-1/2 z-20 p-2 md:p-4 bg-white shadow-xl rounded-full border border-gray-100 text-corporate hover:bg-brand-light hover:text-white transition-all duration-300 flex items-center justify-center group/btn ${!canScrollRight ? 'hidden' : ''}`}
               aria-label="Next job"
             >
               <ChevronRight size={28} className="group-hover/btn:translate-x-1 transition-transform" />
@@ -182,6 +215,8 @@ const Careers: React.FC = () => {
 
             <div 
               ref={jobsContainerRef}
+              onScroll={updateScrollState}
+              onTouchStart={() => { pendingTargetRef.current = null; }}
               onMouseDown={handleMouseDown}
               onMouseMove={handleMouseMove}
               onMouseUp={handleMouseUp}
