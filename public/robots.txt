@@ -25,4 +25,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://joaquim-fernandes.pt/sitemap.xml
+Sitemap: https://joaquimfernandes.pt/sitemap.xml

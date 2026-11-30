@@ -7,7 +7,7 @@ import {
   buildLocalizedPath,
 } from '@/context/LanguageContext';
 
-const BASE_URL = 'https://joaquim-fernandes.pt';
+const BASE_URL = 'https://joaquimfernandes.pt';
 export const COMPANY_LOGO_URL =
   'https://drive.google.com/thumbnail?id=1BTpjyYhqw2fL_Dr_f9f1S_3ylE8dXwi5&sz=w1000';
 

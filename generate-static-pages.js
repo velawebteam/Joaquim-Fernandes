@@ -25,7 +25,7 @@ if (!match) {
 
 const translations = vm.runInNewContext(`(${match[1]})`);
 
-const BASE_URL = 'https://joaquim-fernandes.pt';
+const BASE_URL = 'https://joaquimfernandes.pt';
 const SITE_NAME = 'Joaquim & Fernandes, Lda';
 const COMPANY_LOGO_URL =
   'https://drive.google.com/thumbnail?id=1BTpjyYhqw2fL_Dr_f9f1S_3ylE8dXwi5&sz=w1000';
