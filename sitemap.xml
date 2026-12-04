@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://joaquimfernandes.pt/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/sobre</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/sobre" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/sobre" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/sobre" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/sobre" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/sobre" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/sobre</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/sobre" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/sobre" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/sobre" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/sobre" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/sobre" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/sobre</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/sobre" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/sobre" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/sobre" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/sobre" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/sobre" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/sobre</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/sobre" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/sobre" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/sobre" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/sobre" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/sobre" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/servicos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/servicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/servicos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/servicos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/servicos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/servicos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/servicos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/servicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/servicos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/servicos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/servicos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/servicos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/servicos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/servicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/servicos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/servicos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/servicos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/servicos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/servicos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/servicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/servicos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/servicos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/servicos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/servicos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/iluminacao</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/iluminacao" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/iluminacao</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/iluminacao" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/iluminacao</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/iluminacao" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/iluminacao</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/iluminacao" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/iluminacao" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/parceiros</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/parceiros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/parceiros" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/parceiros" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/parceiros" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/parceiros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/parceiros</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/parceiros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/parceiros" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/parceiros" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/parceiros" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/parceiros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/parceiros</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/parceiros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/parceiros" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/parceiros" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/parceiros" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/parceiros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/parceiros</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/parceiros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/parceiros" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/parceiros" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/parceiros" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/parceiros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/recrutamento</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/recrutamento" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/recrutamento</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/recrutamento" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/recrutamento</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/recrutamento" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/recrutamento</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/recrutamento" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/recrutamento" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/contacto</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/contacto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/contacto" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/contacto" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/contacto" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/contacto" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/contacto</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/contacto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/contacto" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/contacto" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/contacto" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/contacto" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/contacto</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/contacto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/contacto" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/contacto" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/contacto" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/contacto" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/contacto</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/contacto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/contacto" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/contacto" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/contacto" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/contacto" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/perguntas-frequentes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/perguntas-frequentes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/perguntas-frequentes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/perguntas-frequentes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/perguntas-frequentes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/perguntas-frequentes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/perguntas-frequentes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/perguntas-frequentes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/perguntas-frequentes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/politica-qualidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/politica-qualidade" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/politica-qualidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/politica-qualidade" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/politica-qualidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/politica-qualidade" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/politica-qualidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/politica-qualidade" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/politica-qualidade" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/privacidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/privacidade" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/privacidade" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/privacidade" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/privacidade" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/privacidade" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/privacidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/privacidade" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/privacidade" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/privacidade" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/privacidade" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/privacidade" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/privacidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/privacidade" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/privacidade" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/privacidade" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/privacidade" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/privacidade" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/privacidade</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/privacidade" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/privacidade" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/privacidade" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/privacidade" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/privacidade" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/politica-cookies</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/politica-cookies" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/politica-cookies</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/politica-cookies" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/politica-cookies</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/politica-cookies" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/politica-cookies</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/politica-cookies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/politica-cookies" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/termos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/termos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/termos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/termos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/termos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/termos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/termos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/termos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/termos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/termos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/termos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/termos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/termos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/termos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/termos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/termos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/termos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/termos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/termos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/termos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/termos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/termos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/termos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/termos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/plrs</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/plrs" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/plrs" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/plrs" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/plrs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/plrs" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/plrs</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/plrs" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/plrs" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/plrs" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/plrs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/plrs" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/plrs</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/plrs" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/plrs" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/plrs" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/plrs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/plrs" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/plrs</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/plrs" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/plrs" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/plrs" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/plrs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/plrs" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/infraestruturas</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/infraestruturas" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/infraestruturas</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/infraestruturas" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/infraestruturas</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/infraestruturas" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/infraestruturas</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/infraestruturas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/infraestruturas" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/postos-transformacao</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/postos-transformacao" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/postos-transformacao</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/postos-transformacao" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/postos-transformacao</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/postos-transformacao" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/postos-transformacao</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/postos-transformacao" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/postos-transformacao" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/instalacoes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/instalacoes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/instalacoes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/instalacoes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/instalacoes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/instalacoes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/instalacoes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/instalacoes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/instalacoes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/projetos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/projetos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/projetos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/projetos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/projetos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/projetos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/projetos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/projetos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/projetos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/projetos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/projetos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/projetos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/projetos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/projetos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/projetos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/projetos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/projetos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/projetos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/projetos</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/projetos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/projetos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/projetos" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/projetos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/projetos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/telecomunicacoes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/telecomunicacoes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/telecomunicacoes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/telecomunicacoes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/telecomunicacoes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/telecomunicacoes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/telecomunicacoes</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/telecomunicacoes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/telecomunicacoes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/outros</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/outros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/outros" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/outros" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/outros" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/outros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/en/outros</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/outros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/outros" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/outros" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/outros" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/outros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/es/outros</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/outros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/outros" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/outros" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/outros" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/outros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joaquimfernandes.pt/fr/outros</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://joaquimfernandes.pt/outros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joaquimfernandes.pt/en/outros" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://joaquimfernandes.pt/es/outros" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joaquimfernandes.pt/fr/outros" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joaquimfernandes.pt/outros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
