@@ -117,7 +117,7 @@ const ComplexLightningBolt = ({ isMainStrike }: { isMainStrike: boolean }) => (
 );
 
 const heroImages = [
-  "https://drive.google.com/thumbnail?id=1f3cG7QmXTZZkDD6f4hXnHQYhnloBSREL&sz=w1920"
+  "https://drive.google.com/thumbnail?id=1itAeOslFxWZEXGx611F95kYUpvaN8hJz&sz=w1920"
 ];
 
 const Home: React.FC = () => {
@@ -271,7 +271,7 @@ const Home: React.FC = () => {
               key={currentHeroImage}
               src={heroImages[currentHeroImage]}
               alt="Joaquim & Fernandes — Infraestruturas Elétricas"
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover object-[calc(100%_+_50px)_center] origin-right md:object-center md:origin-center"
               referrerPolicy="no-referrer"
               initial={{ opacity: 0, scale: 1.12 }}
               animate={{ opacity: 1, scale: 1.05 }}

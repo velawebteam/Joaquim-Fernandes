@@ -815,6 +815,54 @@ const translations = {
           { name: "Compromisso Pagamento Pontual", desc: "Iniciativa que distingue empresas que cumprem prazos de pagamento a fornecedores e promovem a ética empresarial." }
         ]
       },
+      capabilities: {
+        title: "Certificações Técnicas & Alvará IMPIC",
+        subtitle: "Consulte aqui as nossas habilitações e capacidades técnicas certificadas.",
+        tableTitle: "Qualificações e Referências Técnicas Certificadas",
+        headers: {
+          area: "Área de Atuação",
+          qualification: "Qualificação",
+          reference: "Referência Técnica"
+        },
+        rows: {
+          mvArea: "Média Tensão",
+          mvQual1: "Ligações Aéreas e Subterrâneas",
+          mvQual2: "Postos de Transformação e Seccionamento",
+          lvArea: "Baixa Tensão",
+          lvQual1: "Redes de Distribuição e Iluminação Pública",
+          lvQual2: "Ligações de Ramais e Edifícios",
+          specialArea: "Trabalhos Especiais",
+          specialQual1: "Trabalhos Em Tensão (sem corte)",
+          specialQual2: "Limpeza e Conservação de Postos de Seccionamento",
+          meteringArea: "Contagens e Dados",
+          meteringQual: "Gestão de Contadores (BTN e BTE) e TeleServiços"
+        },
+        classesTitle: "Classes a Destacar",
+        classes: [
+          {
+            badge: "CLASSE 5",
+            title: "Instalações Elétricas",
+            prefix: "Capacidade técnica para grandes empreitadas até ",
+            amount: "3,2M€",
+            suffix: "."
+          },
+          {
+            badge: "CLASSE 4",
+            title: "Postos de Transformação",
+            prefix: "Especialização em infraestruturas elétricas até ",
+            amount: "1,6M€",
+            suffix: "."
+          },
+          {
+            badge: "CLASSE 4",
+            title: "Redes Elétricas",
+            prefix: "Habilitação certificada para redes e instalações até ",
+            amount: "1,6M€",
+            suffix: "."
+          }
+        ],
+        footnote: "Certificações atualizadas de acordo com as normas vigentes do IMPIC e padrões europeus de segurança elétrica."
+      },
       teamSection: {
         title: "A Nossa Equipa",
         subtitle: "Quem Somos Nós",
@@ -1225,6 +1273,54 @@ const translations = {
           { name: "ISO 9001:2015 Compliance Certificate", desc: "Certified Quality Management System, ensuring rigor in all processes." },
           { name: "Commitment to Timely Payment", desc: "Initiative that distinguishes companies that meet payment deadlines to suppliers and promote business ethics." }
         ]
+      },
+      capabilities: {
+        title: "Technical Certifications & IMPIC Permit",
+        subtitle: "Consult our certified technical qualifications and capabilities here.",
+        tableTitle: "Certified Technical Qualifications and References",
+        headers: {
+          area: "Area of Activity",
+          qualification: "Qualification",
+          reference: "Technical Reference"
+        },
+        rows: {
+          mvArea: "Medium Voltage",
+          mvQual1: "Overhead and Underground Connections",
+          mvQual2: "Transformer and Switching Substations",
+          lvArea: "Low Voltage",
+          lvQual1: "Distribution Networks and Public Lighting",
+          lvQual2: "Service Drops and Building Connections",
+          specialArea: "Special Works",
+          specialQual1: "Live-Line Working (without power cut)",
+          specialQual2: "Cleaning and Maintenance of Switching Substations",
+          meteringArea: "Metering & Data",
+          meteringQual: "Meter Management (LVN and LVS) and TeleServices"
+        },
+        classesTitle: "Key Permit Classes",
+        classes: [
+          {
+            badge: "CLASS 5",
+            title: "Electrical Installations",
+            prefix: "Technical capacity for large contracts up to ",
+            amount: "€3.2M",
+            suffix: "."
+          },
+          {
+            badge: "CLASS 4",
+            title: "Transformer Substations",
+            prefix: "Specialization in electrical infrastructure up to ",
+            amount: "€1.6M",
+            suffix: "."
+          },
+          {
+            badge: "CLASS 4",
+            title: "Electrical Grids",
+            prefix: "Certified qualification for grids and installations up to ",
+            amount: "€1.6M",
+            suffix: "."
+          }
+        ],
+        footnote: "Certifications updated in accordance with current IMPIC regulations and European electrical safety standards."
       },
       teamSection: {
         title: "Our Team",
@@ -2631,6 +2727,54 @@ const translations = {
         }
       ]
     },
+    "capabilities": {
+      "title": "Certificaciones Técnicas y Licencia IMPIC",
+      "subtitle": "Consulte aquí nuestras habilitaciones y capacidades técnicas certificadas.",
+      "tableTitle": "Cualificaciones y Referencias Técnicas Certificadas",
+      "headers": {
+        "area": "Área de Actuación",
+        "qualification": "Cualificación",
+        "reference": "Referencia Técnica"
+      },
+      "rows": {
+        "mvArea": "Media Tensión",
+        "mvQual1": "Conexiones Aéreas y Subterráneas",
+        "mvQual2": "Centros de Transformación y Seccionamiento",
+        "lvArea": "Baja Tensión",
+        "lvQual1": "Redes de Distribución y Alumbrado Público",
+        "lvQual2": "Conexiones de Acometidas y Edificios",
+        "specialArea": "Trabajos Especiales",
+        "specialQual1": "Trabajos en Tensión (sin corte)",
+        "specialQual2": "Limpieza y Conservación de Centros de Seccionamiento",
+        "meteringArea": "Medición y Datos",
+        "meteringQual": "Gestión de Contadores (BTN y BTE) y TeleServicios"
+      },
+      "classesTitle": "Clases Destacadas",
+      "classes": [
+        {
+          "badge": "CLASE 5",
+          "title": "Instalaciones Eléctricas",
+          "prefix": "Capacidad técnica para grandes obras hasta ",
+          "amount": "3,2M€",
+          "suffix": "."
+        },
+        {
+          "badge": "CLASE 4",
+          "title": "Centros de Transformación",
+          "prefix": "Especialización en infraestructuras eléctricas hasta ",
+          "amount": "1,6M€",
+          "suffix": "."
+        },
+        {
+          "badge": "CLASE 4",
+          "title": "Redes Eléctricas",
+          "prefix": "Habilitación certificada para redes e instalaciones hasta ",
+          "amount": "1,6M€",
+          "suffix": "."
+        }
+      ],
+      "footnote": "Certificaciones actualizadas de acuerdo con la normativa vigente del IMPIC y los estándares europeos de seguridad eléctrica."
+    },
     "teamSection": {
       "title": "Nuestro Equipo",
       "subtitle": "¿Quiénes somos?",
@@ -3696,6 +3840,54 @@ const translations = {
           "desc": "Initiative qui distingue les entreprises qui respectent les délais de paiement envers leurs fournisseurs et promeuvent l'éthique des affaires."
         }
       ]
+    },
+    "capabilities": {
+      "title": "Certifications Techniques & Licence IMPIC",
+      "subtitle": "Consultez ici nos habilitations et capacités techniques certifiées.",
+      "tableTitle": "Qualifications et Références Techniques Certifiées",
+      "headers": {
+        "area": "Domaine d'Activité",
+        "qualification": "Qualification",
+        "reference": "Référence Technique"
+      },
+      "rows": {
+        "mvArea": "Moyenne Tension",
+        "mvQual1": "Raccordements Aériens et Souterrains",
+        "mvQual2": "Postes de Transformation et de Sectionnement",
+        "lvArea": "Basse Tension",
+        "lvQual1": "Réseaux de Distribution et Éclairage Public",
+        "lvQual2": "Branchements et Raccordements d'Immeubles",
+        "specialArea": "Travaux Spéciaux",
+        "specialQual1": "Travaux Sous Tension (sans coupure)",
+        "specialQual2": "Nettoyage et Entretien des Postes de Sectionnement",
+        "meteringArea": "Comptage et Données",
+        "meteringQual": "Gestion des Compteurs (BTN et BTE) et TéléServices"
+      },
+      "classesTitle": "Classes Principales",
+      "classes": [
+        {
+          "badge": "CLASSE 5",
+          "title": "Installations Électriques",
+          "prefix": "Capacité technique pour les grands chantiers jusqu'à ",
+          "amount": "3,2M€",
+          "suffix": "."
+        },
+        {
+          "badge": "CLASSE 4",
+          "title": "Postes de Transformation",
+          "prefix": "Spécialisation en infrastructures électriques jusqu'à ",
+          "amount": "1,6M€",
+          "suffix": "."
+        },
+        {
+          "badge": "CLASSE 4",
+          "title": "Réseaux Électriques",
+          "prefix": "Habilitation certifiée pour réseaux et installations jusqu'à ",
+          "amount": "1,6M€",
+          "suffix": "."
+        }
+      ],
+      "footnote": "Certifications mises à jour conformément aux normes en vigueur de l'IMPIC et aux standards européens de sécurité électrique."
     },
     "teamSection": {
       "title": "Notre Équipe",

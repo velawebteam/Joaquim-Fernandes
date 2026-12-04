@@ -187,10 +187,10 @@ const About: React.FC = () => {
                         </div>
                         <div>
                            <h2 className="text-xl md:text-2xl font-bold text-corporate font-heading uppercase tracking-wide">
-                              Certificações Técnicas & Alvará IMPIC
+                              {t.about.capabilities.title}
                            </h2>
                            <p className="text-gray-500 text-sm mt-1">
-                              Consulte aqui as nossas habilitações e capacidades técnicas certificadas.
+                              {t.about.capabilities.subtitle}
                            </p>
                         </div>
                      </div>
@@ -218,55 +218,55 @@ const About: React.FC = () => {
                                  {/* Table Area (2/3) */}
                                  <div className="lg:col-span-2">
                                     <h3 className="text-lg font-bold text-corporate mb-6 uppercase tracking-wider">
-                                       Qualificações e Referências Técnicas Certificadas
+                                       {t.about.capabilities.tableTitle}
                                     </h3>
                                     <div className="overflow-x-auto rounded-sm border border-gray-200 shadow-sm">
                                        <table className="w-full text-left border-collapse bg-white">
                                           <thead className="bg-corporate text-white">
                                              <tr>
-                                                <th className="py-4 px-6 text-xs uppercase tracking-widest font-bold">Área de Atuação</th>
-                                                <th className="py-4 px-6 text-xs uppercase tracking-widest font-bold">Qualificação</th>
-                                                <th className="py-4 px-6 text-xs uppercase tracking-widest font-bold">Referência Técnica</th>
+                                                <th className="py-4 px-6 text-xs uppercase tracking-widest font-bold">{t.about.capabilities.headers.area}</th>
+                                                <th className="py-4 px-6 text-xs uppercase tracking-widest font-bold">{t.about.capabilities.headers.qualification}</th>
+                                                <th className="py-4 px-6 text-xs uppercase tracking-widest font-bold">{t.about.capabilities.headers.reference}</th>
                                              </tr>
                                           </thead>
                                           <tbody className="divide-y divide-gray-100">
                                              {/* Média Tensão */}
                                              <tr className="hover:bg-detail transition-colors">
-                                                <td rowSpan={2} className="py-4 px-6 text-sm font-bold text-corporate bg-gray-50/50 align-middle">Média Tensão</td>
-                                                <td className="py-4 px-6 text-sm text-gray-600">Ligações Aéreas e Subterrâneas</td>
+                                                <td rowSpan={2} className="py-4 px-6 text-sm font-bold text-corporate bg-gray-50/50 align-middle">{t.about.capabilities.rows.mvArea}</td>
+                                                <td className="py-4 px-6 text-sm text-gray-600">{t.about.capabilities.rows.mvQual1}</td>
                                                 <td className="py-4 px-6 text-sm font-bold text-accent">LAMT / LSMT</td>
                                              </tr>
                                              <tr className="hover:bg-detail transition-colors">
-                                                <td className="py-4 px-6 text-sm text-gray-600">Postos de Transformação e Seccionamento</td>
+                                                <td className="py-4 px-6 text-sm text-gray-600">{t.about.capabilities.rows.mvQual2}</td>
                                                 <td className="py-4 px-6 text-sm font-bold text-accent">PST</td>
                                              </tr>
                                              
                                              {/* Baixa Tensão */}
                                              <tr className="hover:bg-detail transition-colors">
-                                                <td rowSpan={2} className="py-4 px-6 text-sm font-bold text-corporate bg-gray-50/50 align-middle">Baixa Tensão</td>
-                                                <td className="py-4 px-6 text-sm text-gray-600">Redes de Distribuição e Iluminação Pública</td>
+                                                <td rowSpan={2} className="py-4 px-6 text-sm font-bold text-corporate bg-gray-50/50 align-middle">{t.about.capabilities.rows.lvArea}</td>
+                                                <td className="py-4 px-6 text-sm text-gray-600">{t.about.capabilities.rows.lvQual1}</td>
                                                 <td className="py-4 px-6 text-sm font-bold text-accent">RABT / RSBT / IP</td>
                                              </tr>
                                              <tr className="hover:bg-detail transition-colors">
-                                                <td className="py-4 px-6 text-sm text-gray-600">Ligações de Ramais e Edifícios</td>
+                                                <td className="py-4 px-6 text-sm text-gray-600">{t.about.capabilities.rows.lvQual2}</td>
                                                 <td className="py-4 px-6 text-sm font-bold text-accent">CHABT / CHSBT</td>
                                              </tr>
 
                                              {/* Trabalhos Especiais */}
                                              <tr className="hover:bg-detail transition-colors">
-                                                <td rowSpan={2} className="py-4 px-6 text-sm font-bold text-corporate bg-gray-50/50 align-middle">Trabalhos Especiais</td>
-                                                <td className="py-4 px-6 text-sm text-gray-600">Trabalhos Em Tensão (sem corte)</td>
+                                                <td rowSpan={2} className="py-4 px-6 text-sm font-bold text-corporate bg-gray-50/50 align-middle">{t.about.capabilities.rows.specialArea}</td>
+                                                <td className="py-4 px-6 text-sm text-gray-600">{t.about.capabilities.rows.specialQual1}</td>
                                                 <td className="py-4 px-6 text-sm font-bold text-accent">TET</td>
                                              </tr>
                                              <tr className="hover:bg-detail transition-colors">
-                                                <td className="py-4 px-6 text-sm text-gray-600">Limpeza e Conservação de Postos de Seccionamento</td>
+                                                <td className="py-4 px-6 text-sm text-gray-600">{t.about.capabilities.rows.specialQual2}</td>
                                                 <td className="py-4 px-6 text-sm font-bold text-accent">TET LPZ PST</td>
                                              </tr>
 
                                              {/* Contagens e Dados */}
                                              <tr className="hover:bg-detail transition-colors">
-                                                <td className="py-4 px-6 text-sm font-bold text-corporate bg-gray-50/50 align-middle">Contagens e Dados</td>
-                                                <td className="py-4 px-6 text-sm text-gray-600">Gestão de Contadores (BTN e BTE) e TeleServiços</td>
+                                                <td className="py-4 px-6 text-sm font-bold text-corporate bg-gray-50/50 align-middle">{t.about.capabilities.rows.meteringArea}</td>
+                                                <td className="py-4 px-6 text-sm text-gray-600">{t.about.capabilities.rows.meteringQual}</td>
                                                 <td className="py-4 px-6 text-sm font-bold text-accent">TS / CONT MT BTE / BTN</td>
                                              </tr>
                                           </tbody>
@@ -277,44 +277,26 @@ const About: React.FC = () => {
                                  {/* Classes Highlighting (1/3) */}
                                  <div className="bg-white p-8 rounded-sm border-l-4 border-brand-light shadow-sm self-start">
                                     <h3 className="text-lg font-bold text-corporate mb-8 uppercase tracking-wider">
-                                       Classes a Destacar
+                                       {t.about.capabilities.classesTitle}
                                     </h3>
                                     <div className="space-y-8">
-                                       <div className="relative group">
-                                          <div className="flex items-center gap-3 mb-2 whitespace-nowrap">
-                                             <span className="bg-corporate text-white text-xs font-bold px-3 py-1 rounded-sm">CLASSE 5</span>
-                                             <h4 className="font-bold text-corporate uppercase text-sm">Instalações Elétricas</h4>
-                                          </div>
-                                          <p className="text-gray-600 text-sm leading-relaxed">
-                                             Capacidade técnica para grandes empreitadas até <span className="font-bold text-corporate">3,2M€</span>.
-                                          </p>
-                                       </div>
-
-                                       <div className="relative group">
-                                          <div className="flex items-center gap-3 mb-2 whitespace-nowrap">
-                                             <span className="bg-brand-light text-corporate text-xs font-bold px-3 py-1 rounded-sm">CLASSE 4</span>
-                                             <h4 className="font-bold text-corporate uppercase text-sm">Postos de Transformação</h4>
-                                          </div>
-                                          <p className="text-gray-600 text-sm leading-relaxed">
-                                             Especialização em infraestruturas elétricas até <span className="font-bold text-corporate">1,6M€</span>.
-                                          </p>
-                                       </div>
-
-                                       <div className="relative group">
-                                          <div className="flex items-center gap-3 mb-2 whitespace-nowrap">
-                                             <span className="bg-brand-light text-corporate text-xs font-bold px-3 py-1 rounded-sm">CLASSE 4</span>
-                                             <h4 className="font-bold text-corporate uppercase text-sm">Redes Elétricas</h4>
-                                          </div>
-                                          <p className="text-gray-600 text-sm leading-relaxed">
-                                             Habilitação certificada para redes e instalações até <span className="font-bold text-corporate">1,6M€</span>.
-                                          </p>
-                                       </div>
+                                       {t.about.capabilities.classes.map((cls: any, idx: number) => (
+                                         <div key={idx} className="relative group">
+                                            <div className="flex items-center gap-3 mb-2 whitespace-nowrap">
+                                               <span className={`${idx === 0 ? 'bg-corporate text-white' : 'bg-brand-light text-corporate'} text-xs font-bold px-3 py-1 rounded-sm`}>{cls.badge}</span>
+                                               <h4 className="font-bold text-corporate uppercase text-sm">{cls.title}</h4>
+                                            </div>
+                                            <p className="text-gray-600 text-sm leading-relaxed">
+                                               {cls.prefix}<span className="font-bold text-corporate">{cls.amount}</span>{cls.suffix}
+                                            </p>
+                                         </div>
+                                       ))}
                                     </div>
 
                                     <div className="mt-10 pt-6 border-t border-gray-100 flex items-start gap-3">
                                        <Award className="text-accent shrink-0" size={20} />
                                        <p className="text-[10px] text-gray-400 leading-relaxed uppercase font-semibold">
-                                          Certificações atualizadas de acordo com as normas vigentes do IMPIC e padrões europeus de segurança elétrica.
+                                          {t.about.capabilities.footnote}
                                        </p>
                                     </div>
                                  </div>
