@@ -220,7 +220,7 @@ const Contact: React.FC = () => {
     }
 
     try {
-        const ENDPOINT = "https://usebasin.com/f/abc11e244929";
+        const ENDPOINT = "https://formsubmit.co/ajax/vela.web.team@gmail.com";
         
         const response = await fetch(ENDPOINT, {
             method: 'POST',
@@ -234,7 +234,7 @@ const Contact: React.FC = () => {
             setSubmitStatus('success');
         } else {
             const errorData = await response.json();
-            console.error("Formspree Error:", errorData);
+            console.error("FormSubmit Error:", errorData);
             setSubmitStatus('error');
         }
     } catch (error) {
