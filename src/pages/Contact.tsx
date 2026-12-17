@@ -220,9 +220,9 @@ const Contact: React.FC = () => {
     }
 
     try {
-        const FORMSPREE_ENDPOINT = "https://formspree.io/f/xrpkagnz";
+        const ENDPOINT = "https://usebasin.com/f/abc11e244929";
         
-        const response = await fetch(FORMSPREE_ENDPOINT, {
+        const response = await fetch(ENDPOINT, {
             method: 'POST',
             body: data,
             headers: {
