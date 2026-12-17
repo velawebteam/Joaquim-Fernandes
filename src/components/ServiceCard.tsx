@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
-import { useLanguage } from '@/context/LanguageContext';
+import { useLanguage, normalizeRoutePath } from '@/context/LanguageContext';
 
 interface ServiceCardProps {
   title: string;
@@ -37,7 +37,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ title, description, icon, del
           {description}
         </p>
       )}
-      <Link to={link || "/services"} className="inline-flex items-center text-accent font-bold uppercase text-xs tracking-wider group-hover:underline">
+      <Link to={normalizeRoutePath(link || "/servicos/")} className="inline-flex items-center text-accent font-bold uppercase text-xs tracking-wider group-hover:underline">
         {t.common.learnMore} <ArrowRight size={14} className="ml-2 group-hover:translate-x-1 transition-transform" />
       </Link>
     </motion.div>

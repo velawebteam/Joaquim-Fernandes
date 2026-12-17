@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
-import { useLanguage, Language } from '@/context/LanguageContext';
+import { useLanguage, Language, normalizeRoutePath } from '@/context/LanguageContext';
 
 import Logo from '@/components/Logo';
 
@@ -127,13 +127,15 @@ const Navbar: React.FC = () => {
     return null;
   }
 
+  const currentPath = normalizeRoutePath(location.pathname);
+
   const navLinks = [
     { name: t.nav.home, path: '/' },
-    { name: t.nav.about, path: '/sobre' },
-    { name: t.nav.services, path: '/servicos' },
-    { name: t.nav.partners, path: '/parceiros' },
-    { name: t.nav.careers, path: '/recrutamento' },
-    { name: t.nav.contact, path: '/contacto' },
+    { name: t.nav.about, path: '/sobre/' },
+    { name: t.nav.services, path: '/servicos/' },
+    { name: t.nav.partners, path: '/parceiros/' },
+    { name: t.nav.careers, path: '/recrutamento/' },
+    { name: t.nav.contact, path: '/contacto/' },
   ];
 
   return (
@@ -157,7 +159,7 @@ const Navbar: React.FC = () => {
                 key={link.path}
                 to={link.path}
                 className={`font-semibold text-xs xl:text-sm uppercase tracking-wide transition-colors hover:text-brand-light whitespace-nowrap ${
-                  location.pathname === link.path 
+                  currentPath === link.path 
                     ? 'text-brand-light' 
                     : (showSolidNav ? 'text-corporate' : 'text-white drop-shadow-md')
                 }`}
@@ -170,7 +172,7 @@ const Navbar: React.FC = () => {
             <LanguageSwitcher showSolidNav={showSolidNav} />
 
             <Link
-              to="/contacto"
+              to="/contacto/"
               className="bg-accent hover:bg-[#2A3345] text-white font-bold py-2 px-6 rounded-sm transition-colors uppercase text-xs tracking-widest shadow-lg border-b-2 border-transparent hover:border-brand-light whitespace-nowrap"
             >
               {t.nav.quote}
@@ -207,7 +209,7 @@ const Navbar: React.FC = () => {
                 key={link.path}
                 to={link.path}
                 className={`py-4 text-xl font-semibold uppercase tracking-wide border-b border-gray-100 ${
-                   location.pathname === link.path ? 'text-brand-light' : 'text-corporate'
+                   currentPath === link.path ? 'text-brand-light' : 'text-corporate'
                 }`}
                 onClick={() => setIsOpen(false)}
               >
@@ -219,7 +221,7 @@ const Navbar: React.FC = () => {
         
         <div className="p-6 bg-gray-50 mt-auto border-t border-gray-200">
           <Link
-            to="/contacto"
+            to="/contacto/"
             onClick={() => setIsOpen(false)}
             className="block w-full bg-accent hover:bg-[#2A3345] text-center text-white font-bold py-4 rounded shadow-md uppercase text-sm tracking-widest transition-colors mb-4"
           >

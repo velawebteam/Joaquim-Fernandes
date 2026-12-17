@@ -29,7 +29,7 @@ const CookieBanner: React.FC = () => {
       <p className="text-xs sm:text-sm text-gray-200 leading-relaxed max-w-4xl">
         {t.cookieBanner.message}{' '}
         <Link
-          to="/politica-cookies"
+          to="/politica-cookies/"
           className="text-brand-light underline hover:text-white transition-colors font-semibold"
         >
           {t.cookieBanner.policyLink}

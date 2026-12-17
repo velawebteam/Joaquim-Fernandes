@@ -173,7 +173,7 @@ const ServiceDetail: React.FC = () => {
       <div className="container mx-auto px-4 md:px-12 py-12 md:py-16">
         
         {/* Breadcrumb / Back Link */}
-        <Link to="/servicos" className="inline-flex items-center text-gray-500 hover:text-brand-light mb-8 md:mb-12 transition-colors font-semibold text-sm">
+        <Link to="/servicos/" className="inline-flex items-center text-gray-500 hover:text-brand-light mb-8 md:mb-12 transition-colors font-semibold text-sm">
           <ArrowLeft size={16} className="mr-2" /> {t.nav.services}
         </Link>
 
@@ -263,7 +263,7 @@ const ServiceDetail: React.FC = () => {
                                {featureHowItWorks.buttonLabel && (
                                  <div className="mt-6 flex justify-center md:justify-start">
                                    <Link 
-                                     to={`/contacto?subject=outros&message=${encodeURIComponent(featureHowItWorks.contactMessage || "")}`}
+                                     to={`/contacto/?subject=outros&message=${encodeURIComponent(featureHowItWorks.contactMessage || "")}`}
                                      className="inline-flex items-center gap-2 bg-accent hover:bg-corporate text-white font-bold py-3 px-6 rounded text-xs md:text-sm uppercase tracking-widest transition-all duration-300 shadow-md hover:shadow-lg"
                                    >
                                      {featureHowItWorks.buttonLabel}

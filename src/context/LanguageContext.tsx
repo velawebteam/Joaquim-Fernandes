@@ -28,12 +28,21 @@ export function stripLanguagePrefix(pathname: string): string {
   return stripped.startsWith('/') ? stripped : `/${stripped}`;
 }
 
+export function normalizeRoutePath(path: string): string {
+  const [rawPathname, suffix = ''] = (path || '/').split(/(?=[?#])/);
+  const clean = rawPathname === '' ? '/' : rawPathname.startsWith('/') ? rawPathname : `/${rawPathname}`;
+  const normalized = clean === '/' || clean.endsWith('/') ? clean : `${clean}/`;
+  return `${normalized}${suffix}`;
+}
+
 export function buildLocalizedPath(lang: Language, path: string): string {
-  const cleanPath = stripLanguagePrefix(path || '/');
+  const [rawPathname, suffix = ''] = (path || '/').split(/(?=[?#])/);
+  const cleanPath = stripLanguagePrefix(rawPathname || '/');
+  const normalized = normalizeRoutePath(cleanPath);
   if (lang === 'pt') {
-    return cleanPath === '' ? '/' : cleanPath;
+    return `${normalized}${suffix}`;
   }
-  return cleanPath === '/' ? `/${lang}` : `/${lang}${cleanPath}`;
+  return normalized === '/' ? `/${lang}/${suffix}` : `/${lang}${normalized}${suffix}`;
 }
 
 interface LanguageContextType {
@@ -1978,7 +1987,7 @@ const translations = {
         { "title": "Experiencia profesional", "desc": "Conocimiento y competencia" }
       ]
     },
-    "installations": {
+    "instalacoes": {
       "seoTitle": "Instalaciones Eléctricas",
       "title": "Instalaciones eléctricas",
       "description": "Soluciones eléctricas seguras y certificadas para cualquier tipo de edificación.",

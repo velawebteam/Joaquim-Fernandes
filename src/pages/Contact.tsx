@@ -220,8 +220,7 @@ const Contact: React.FC = () => {
     }
 
     try {
-        // !!! IMPORTANTE: SUBSTITUA PELO SEU ID FORMSPREE !!!
-        const FORMSPREE_ENDPOINT = "https://formspree.io/f/INSIRA_O_SEU_ID_FORMSPREE_AQUI"; 
+        const FORMSPREE_ENDPOINT = "https://formspree.io/f/xrpkagnz";
         
         const response = await fetch(FORMSPREE_ENDPOINT, {
             method: 'POST',
@@ -884,7 +883,7 @@ const Contact: React.FC = () => {
                     />
                     <span>
                       {t.contact.form.privacyConsentPrefix}{' '}
-                      <Link to="/privacidade" className="text-accent font-semibold underline hover:text-corporate transition-colors">
+                      <Link to="/privacidade/" className="text-accent font-semibold underline hover:text-corporate transition-colors">
                         {t.contact.form.privacyConsentLink}
                       </Link>{' '}
                       {t.contact.form.privacyConsentSuffix} <span className="text-red-500">*</span>

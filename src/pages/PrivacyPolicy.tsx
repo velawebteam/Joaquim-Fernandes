@@ -101,10 +101,10 @@ const PrivacyPolicy: React.FC = () => {
 
             <div className="mt-12 pt-8 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
                <div className="flex flex-wrap gap-4">
-                  <Link to="/politica-cookies" className="text-accent hover:underline font-medium">
+                  <Link to="/politica-cookies/" className="text-accent hover:underline font-medium">
                      {t.footer.cookies}
                   </Link>
-                  <Link to="/termos" className="text-accent hover:underline font-medium">
+                  <Link to="/termos/" className="text-accent hover:underline font-medium">
                      {t.footer.terms}
                   </Link>
                </div>

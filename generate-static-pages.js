@@ -67,8 +67,11 @@ function escapeHtml(str) {
 }
 
 function buildLocalizedPath(lang, routePath) {
-  if (lang === 'pt') return routePath === '/' ? '/' : routePath;
-  return routePath === '/' ? `/${lang}` : `/${lang}${routePath}`;
+  const [rawPathname, suffix = ''] = (routePath || '/').split(/(?=[?#])/);
+  const clean = rawPathname === '' ? '/' : rawPathname.startsWith('/') ? rawPathname : `/${rawPathname}`;
+  const normalized = clean === '/' || clean.endsWith('/') ? clean : `${clean}/`;
+  if (lang === 'pt') return `${normalized}${suffix}`;
+  return normalized === '/' ? `/${lang}/${suffix}` : `/${lang}${normalized}${suffix}`;
 }
 
 function formatTitle(title) {
@@ -608,7 +611,7 @@ for (const lang of LANGUAGES) {
     if (localized === '/') {
       fs.writeFileSync(indexHtmlPath, html);
     } else {
-      const targetDir = path.join(distDir, localized.replace(/^\//, ''));
+      const targetDir = path.join(distDir, localized.replace(/^\/|\/$/g, ''));
       fs.mkdirSync(targetDir, { recursive: true });
       fs.writeFileSync(path.join(targetDir, 'index.html'), html);
     }

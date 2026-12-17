@@ -114,7 +114,7 @@ const CookiePolicy: React.FC = () => {
           </div>
 
           <div className="mt-10 pt-6 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-400">
-            <Link to="/privacidade" className="text-accent hover:underline font-medium">
+            <Link to="/privacidade/" className="text-accent hover:underline font-medium">
               {t.footer.privacy}
             </Link>
             <div className="inline-flex items-center gap-2">

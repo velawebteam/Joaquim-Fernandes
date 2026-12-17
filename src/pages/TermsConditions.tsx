@@ -77,10 +77,10 @@ const TermsConditions: React.FC = () => {
                   >
                      CIMAAL (RAL) <ExternalLink size={12} />
                   </a>
-                  <Link to="/privacidade" className="text-accent hover:underline font-semibold">
+                  <Link to="/privacidade/" className="text-accent hover:underline font-semibold">
                      {t.footer.privacy}
                   </Link>
-                  <Link to="/politica-cookies" className="text-accent hover:underline font-semibold">
+                  <Link to="/politica-cookies/" className="text-accent hover:underline font-semibold">
                      {t.footer.cookies}
                   </Link>
                </div>

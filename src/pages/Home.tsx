@@ -523,7 +523,7 @@ const Home: React.FC = () => {
             </div>
             <div className="mt-10">
               <Link 
-                to="/servicos" 
+                to="/servicos/" 
                 className="py-3 px-8 rounded-sm font-bold uppercase tracking-widest text-sm transition-all duration-300 transform hover:-translate-y-1 inline-block text-center bg-corporate text-white hover:bg-accent shadow-lg border-b-2 border-transparent hover:border-brand-light w-full sm:w-auto"
               >
                 {t.home.ctaButton}
@@ -589,7 +589,7 @@ const Home: React.FC = () => {
                  <div className="absolute inset-0 bg-brand-light blur-2xl opacity-20 animate-pulse rounded-full"></div>
                )}
                <Link 
-                 to="/contacto" 
+                 to="/contacto/" 
                  className="py-3 px-8 rounded-sm font-bold uppercase tracking-widest text-sm transition-all duration-300 transform hover:-translate-y-1 inline-block text-center bg-accent text-white hover:bg-[#2A3345] shadow-lg hover:shadow-xl border-b-2 border-transparent hover:border-brand-light text-base md:text-lg py-3 md:py-4 px-8 md:px-10 relative z-10 w-full sm:w-auto shadow-[0_0_20px_rgba(141,200,232,0.3)]"
                >
                  {t.home.lightUp.cta}

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { normalizeRoutePath } from '@/context/LanguageContext';
 
 interface CTAButtonProps {
   to: string;
@@ -44,9 +45,11 @@ const CTAButton: React.FC<CTAButtonProps> = ({
     );
   }
 
+  const normalizedTo = to.startsWith('/') ? normalizeRoutePath(to) : to;
+
   return (
     <Link 
-      to={to} 
+      to={normalizedTo} 
       className={combinedClassName}
       onClick={onClick}
     >

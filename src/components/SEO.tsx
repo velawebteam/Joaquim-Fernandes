@@ -51,7 +51,7 @@ const SEO: React.FC<SEOProps> = ({
   servicesList,
   faqItems,
 }) => {
-  const { language } = useLanguage();
+  const { language, t } = useLanguage();
   const siteName = 'Joaquim & Fernandes, Lda';
   const htmlLang = HTML_LANG_MAP[language] || 'pt-PT';
   const ogLocale = OG_LOCALE_MAP[language] || 'pt_PT';
@@ -194,13 +194,14 @@ const SEO: React.FC<SEOProps> = ({
 
   const graph: any[] = [organizationNode, websiteNode, webpageNode];
 
+  const homeLabel = t?.nav?.home || 'Início';
   const resolvedBreadcrumbs: BreadcrumbItem[] =
     breadcrumbs && breadcrumbs.length > 0
       ? breadcrumbs
       : cleanBasePath === '/'
-      ? [{ name: 'Início', url: ptUrl }]
+      ? [{ name: homeLabel, url: currentUrl }]
       : [
-          { name: 'Início', url: `${BASE_URL}${buildLocalizedPath(language, '/')}` },
+          { name: homeLabel, url: `${BASE_URL}${buildLocalizedPath(language, '/')}` },
           { name: fullTitle.split(' | ')[0], url: currentUrl },
         ];
 
