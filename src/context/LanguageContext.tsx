@@ -603,33 +603,6 @@ const translations = {
         },
         {
           id: 2,
-          title: "Operador de Armazém (M/F)",
-          location: "Sede (Faro/Olhão)",
-          type: "Part-time",
-          description: "Responsável pela receção, conferência e organização de materiais elétricos e de construção no estaleiro, garantindo a eficiência do stock.",
-          requirements: ["Experiência em armazém (preferencial)", "Conhecimentos de informática", "Carta de Condução", "Capacidade de organização"],
-          emailSubject: "Candidatura: Operador de Armazém"
-        },
-        {
-          id: 3,
-          title: "Motorista de Pesados com Grua (M/F)",
-          location: "Olhão",
-          type: "Tempo Inteiro",
-          description: "Principais funções: Condução de camião com grua, transporte de materiais, levantamento de postes e movimentação de bobinas e cargas suspensas. Oferecemos: Salário atrativo e compatível com a experiência, prémios anuais e formação contínua.",
-          requirements: ["Carta categoria C (obrigatório)", "Experiência em camião com grua", "Perfil responsável e polivalente", "Experiência com máquinas (valorizado)", "CAM de Pesados de mercadorias (valorizado)", "Preferência por pessoas da região com bom conhecimento da zona"],
-          emailSubject: "Candidatura: Motorista de Pesados com Grua"
-        },
-        {
-          id: 4,
-          title: "Servente (M/F)",
-          location: "Algarve / Alentejo",
-          type: "Tempo Inteiro",
-          description: "Servente para construção de infraestruturas com carta de condução.",
-          requirements: ["Carta de Condução (obrigatório)", "Disponibilidade imediata", "Sentido de responsabilidade"],
-          emailSubject: "Candidatura: Servente"
-        },
-        {
-          id: 5,
           title: "Candidatura Espontânea",
           location: "Algarve / Alentejo",
           type: "Tudo",
@@ -1185,33 +1158,6 @@ const translations = {
         },
         {
           id: 2,
-          title: "Warehouse Operator (M/F)",
-          location: "Headquarters (Faro/Olhão)",
-          type: "Part-time",
-          description: "Responsible for receiving, checking, and organizing electrical and construction materials in the yard, ensuring stock efficiency.",
-          requirements: ["Warehouse experience (preferred)", "Computer skills", "Driving License", "Organizational skills"],
-          emailSubject: "Application: Warehouse Operator"
-        },
-        {
-          id: 3,
-          title: "Heavy Vehicle Driver with Crane (M/F)",
-          location: "Olhão",
-          type: "Full-time",
-          description: "Main functions: Driving a truck with a crane, transporting materials, lifting poles, and handling coils and suspended loads. We offer: Attractive salary compatible with experience, annual bonuses, and continuous training.",
-          requirements: ["Category C License (mandatory)", "Experience with crane trucks", "Responsible and versatile profile", "Experience with machinery (valued)", "Goods Heavy Vehicle CAM (valued)", "Preference for locals with good knowledge of the area"],
-          emailSubject: "Application: Heavy Vehicle Driver with Crane"
-        },
-        {
-          id: 4,
-          title: "General Worker (M/F)",
-          location: "Algarve / Alentejo",
-          type: "Full-time",
-          description: "Infrastructure construction worker with a driving license.",
-          requirements: ["Driving License (required)", "Immediate availability", "Sense of responsibility"],
-          emailSubject: "Application: General Worker"
-        },
-        {
-          id: 5,
           title: "Spontaneous Application",
           location: "Algarve / Alentejo",
           type: "All",
