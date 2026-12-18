@@ -10,6 +10,8 @@ const Contact: React.FC = () => {
   const location = useLocation();
   const formRef = useRef<HTMLDivElement>(null);
   
+  const ATTACHMENTS_DISABLED = true;
+
   // ESTADOS DO FORMULÁRIO
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
@@ -115,6 +117,7 @@ const Contact: React.FC = () => {
   };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    if (ATTACHMENTS_DISABLED) return;
     const file = e.target.files?.[0];
     if (file) {
       if (file.type === 'application/pdf') {
@@ -134,6 +137,7 @@ const Contact: React.FC = () => {
   };
 
   const handleProjectImagesChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    if (ATTACHMENTS_DISABLED) return;
     const files = e.target.files;
     if (files && files.length > 0) {
       // Check total size or individual size if needed
@@ -207,20 +211,20 @@ const Contact: React.FC = () => {
         data.append('empresa_morada', formData.companyAddress);
     }
 
-    // Append File if exists
-    if (formData.cvFile) {
+    // Append File if exists and attachments are enabled
+    if (!ATTACHMENTS_DISABLED && formData.cvFile) {
         data.append('attachment', formData.cvFile);
     }
 
-    // Append Project Images if exists
-    if (formData.projectImages) {
+    // Append Project Images if exists and attachments are enabled
+    if (!ATTACHMENTS_DISABLED && formData.projectImages) {
         for (let i = 0; i < formData.projectImages.length; i++) {
             data.append('images[]', formData.projectImages[i]);
         }
     }
 
     try {
-        const ENDPOINT = "https://formsubmit.co/ajax/vela.web.team@gmail.com";
+        const ENDPOINT = "https://formspree.io/f/myejdyab";
         
         const response = await fetch(ENDPOINT, {
             method: 'POST',
@@ -234,7 +238,7 @@ const Contact: React.FC = () => {
             setSubmitStatus('success');
         } else {
             const errorData = await response.json();
-            console.error("FormSubmit Error:", errorData);
+            console.error("Formspree Error:", errorData);
             setSubmitStatus('error');
         }
     } catch (error) {
@@ -560,11 +564,38 @@ const Contact: React.FC = () => {
 
                       {/* File Upload for Budget */}
                       <div>
-                        <label className="block text-sm font-bold text-gray-700 mb-3">
-                          Anexar projeto/croqui/documentação E-Redes
-                        </label>
+                        <div className="flex flex-wrap items-center gap-2 mb-3">
+                          <label className="block text-sm font-bold text-gray-700">
+                            Anexar projeto/croqui/documentação E-Redes
+                          </label>
+                          {ATTACHMENTS_DISABLED && (
+                            <span className="inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-300 px-2 py-0.5 rounded-sm">
+                              <AlertTriangle size={12} />
+                              {t.contact.form.attachmentsDisabledBadge}
+                            </span>
+                          )}
+                        </div>
                         
-                        {!formData.cvFile ? (
+                        {ATTACHMENTS_DISABLED ? (
+                          <div aria-disabled="true" className="relative border-2 border-dashed border-gray-300 bg-gray-100 rounded-lg p-6 text-center cursor-not-allowed opacity-75">
+                            <input
+                              type="file"
+                              accept="application/pdf"
+                              disabled
+                              aria-label="Anexar projeto/croqui/documentação E-Redes"
+                              className="sr-only"
+                            />
+                            <div className="flex flex-col items-center justify-center">
+                              <Upload className="text-gray-400 mb-2" size={24} />
+                              <span className="text-sm font-semibold text-gray-500 line-through">
+                                {t.contact.form.uploadFile} ({t.contact.form.fileHint})
+                              </span>
+                              <span className="text-xs text-amber-800 font-medium mt-2 max-w-md">
+                                {t.contact.form.attachmentsDisabledNote}
+                              </span>
+                            </div>
+                          </div>
+                        ) : !formData.cvFile ? (
                           <div className={`relative border-2 border-dashed border-gray-300 bg-gray-50 hover:bg-gray-100 transition-colors rounded-lg p-6 text-center group cursor-pointer ${isSubmitting ? 'opacity-50 pointer-events-none' : ''}`}>
                             <input 
                               type="file" 
@@ -605,11 +636,39 @@ const Contact: React.FC = () => {
 
                       {/* Image Upload for Budget */}
                       <div className="mt-6">
-                        <label className="block text-sm font-bold text-gray-700 mb-3">
-                          Anexar Imagens
-                        </label>
+                        <div className="flex flex-wrap items-center gap-2 mb-3">
+                          <label className="block text-sm font-bold text-gray-700">
+                            Anexar Imagens
+                          </label>
+                          {ATTACHMENTS_DISABLED && (
+                            <span className="inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-300 px-2 py-0.5 rounded-sm">
+                              <AlertTriangle size={12} />
+                              {t.contact.form.attachmentsDisabledBadge}
+                            </span>
+                          )}
+                        </div>
                         
-                        {!formData.projectImages ? (
+                        {ATTACHMENTS_DISABLED ? (
+                          <div aria-disabled="true" className="relative border-2 border-dashed border-gray-300 bg-gray-100 rounded-lg p-6 text-center cursor-not-allowed opacity-75">
+                            <input
+                              type="file"
+                              accept="image/*"
+                              multiple
+                              disabled
+                              aria-label="Anexar Imagens"
+                              className="sr-only"
+                            />
+                            <div className="flex flex-col items-center justify-center">
+                              <Upload className="text-gray-400 mb-2" size={24} />
+                              <span className="text-sm font-semibold text-gray-500 line-through">
+                                Carregar Imagens (Máx 10MB)
+                              </span>
+                              <span className="text-xs text-amber-800 font-medium mt-2 max-w-md">
+                                {t.contact.form.attachmentsDisabledNote}
+                              </span>
+                            </div>
+                          </div>
+                        ) : !formData.projectImages ? (
                           <div className={`relative border-2 border-dashed border-gray-300 bg-gray-50 hover:bg-gray-100 transition-colors rounded-lg p-6 text-center group cursor-pointer ${isSubmitting ? 'opacity-50 pointer-events-none' : ''}`}>
                             <input 
                               type="file" 
@@ -717,11 +776,38 @@ const Contact: React.FC = () => {
 
                       {/* Presentation Upload */}
                       <div>
-                        <label className="block text-sm font-bold text-gray-700 mb-3">
-                          {t.contact.form.presentation}
-                        </label>
+                        <div className="flex flex-wrap items-center gap-2 mb-3">
+                          <label className="block text-sm font-bold text-gray-700">
+                            {t.contact.form.presentation}
+                          </label>
+                          {ATTACHMENTS_DISABLED && (
+                            <span className="inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-300 px-2 py-0.5 rounded-sm">
+                              <AlertTriangle size={12} />
+                              {t.contact.form.attachmentsDisabledBadge}
+                            </span>
+                          )}
+                        </div>
                         
-                        {!formData.cvFile ? (
+                        {ATTACHMENTS_DISABLED ? (
+                          <div aria-disabled="true" className="relative border-2 border-dashed border-gray-300 bg-gray-100 rounded-lg p-6 text-center cursor-not-allowed opacity-75">
+                            <input
+                              type="file"
+                              accept="application/pdf"
+                              disabled
+                              aria-label={t.contact.form.presentation}
+                              className="sr-only"
+                            />
+                            <div className="flex flex-col items-center justify-center">
+                              <Upload className="text-gray-400 mb-2" size={24} />
+                              <span className="text-sm font-semibold text-gray-500 line-through">
+                                {t.contact.form.uploadFile} ({t.contact.form.fileHint})
+                              </span>
+                              <span className="text-xs text-amber-800 font-medium mt-2 max-w-md">
+                                {t.contact.form.attachmentsDisabledNote}
+                              </span>
+                            </div>
+                          </div>
+                        ) : !formData.cvFile ? (
                           <div className={`relative border-2 border-dashed border-gray-300 bg-gray-50 hover:bg-gray-100 transition-colors rounded-lg p-6 text-center group cursor-pointer ${isSubmitting ? 'opacity-50 pointer-events-none' : ''}`}>
                             <input 
                               type="file" 
@@ -807,11 +893,38 @@ const Contact: React.FC = () => {
 
                       {/* CV Upload */}
                       <div>
-                        <label className="block text-sm font-bold text-gray-700 mb-3">
-                          {t.contact.form.cv}
-                        </label>
+                        <div className="flex flex-wrap items-center gap-2 mb-3">
+                          <label className="block text-sm font-bold text-gray-700">
+                            {t.contact.form.cv}
+                          </label>
+                          {ATTACHMENTS_DISABLED && (
+                            <span className="inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-300 px-2 py-0.5 rounded-sm">
+                              <AlertTriangle size={12} />
+                              {t.contact.form.attachmentsDisabledBadge}
+                            </span>
+                          )}
+                        </div>
                         
-                        {!formData.cvFile ? (
+                        {ATTACHMENTS_DISABLED ? (
+                          <div aria-disabled="true" className="relative border-2 border-dashed border-gray-300 bg-gray-100 rounded-lg p-6 text-center cursor-not-allowed opacity-75">
+                            <input
+                              type="file"
+                              accept="application/pdf"
+                              disabled
+                              aria-label={t.contact.form.cv}
+                              className="sr-only"
+                            />
+                            <div className="flex flex-col items-center justify-center">
+                              <Upload className="text-gray-400 mb-2" size={24} />
+                              <span className="text-sm font-semibold text-gray-500 line-through">
+                                {t.contact.form.uploadFile} ({t.contact.form.fileHint})
+                              </span>
+                              <span className="text-xs text-amber-800 font-medium mt-2 max-w-md">
+                                {t.contact.form.attachmentsDisabledNote}
+                              </span>
+                            </div>
+                          </div>
+                        ) : !formData.cvFile ? (
                           <div className={`relative border-2 border-dashed border-gray-300 bg-gray-50 hover:bg-gray-100 transition-colors rounded-lg p-6 text-center group cursor-pointer ${isSubmitting ? 'opacity-50 pointer-events-none' : ''}`}>
                             <input 
                               type="file" 
